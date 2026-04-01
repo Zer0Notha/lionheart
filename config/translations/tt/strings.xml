@@ -74,6 +74,7 @@
     <string name="paste_from_clipboard">Кертү</string>
     <string name="clipboard_empty">Алмашу буферы буш</string>
     <string name="scan_qr">QR-код сканерлау</string>
+    <string name="server_not_found">Бу сервер исемлектә юк инде. Кайту өчен «Кайту» төймәсенә басыгыз.</string>
     <string name="server_section">Сервер</string>
     <string name="name">Исем</string>
     <string name="country">Ил</string>
